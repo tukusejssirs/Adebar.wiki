@@ -5,6 +5,8 @@ Here you'll find some documentation and other details on *Adebar*.
 * [[Installation]] (including requirements and download)
 * [[Configuration]]
 * [[Usage]]
+  * [[Backup]]
+  * [[Restoration]]
 * [[Files]] that ship with *Adebar*, and those created by it
 
 ## Example output
