@@ -2,6 +2,8 @@
     * [[Installation]]
     * [[Configuration]]
     * [[Usage]]
+      * [[Backup]]
+      * [[Restoration]]
     * [[Files]]
 * Example Output
     * [deviceInfo.md](https://github.com/IzzySoft/Adebar/wiki/example-deviceInfo.md)
